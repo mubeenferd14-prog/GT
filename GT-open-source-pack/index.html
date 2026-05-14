@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A dependency-free digital clock that displays live time across 12 global time zones."
+    />
+    <title>Digital Clock - Multi-Timezone Time Display</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="eyebrow">Open Source Learning Project</p>
+      <h1>Digital Clock</h1>
+      <p class="subtitle">
+        Track current time across major global time zones using native JavaScript APIs.
+      </p>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-card" aria-labelledby="local-time-title">
+        <div>
+          <p class="label">Your local time</p>
+          <h2 id="local-time-title" class="local-time" data-local-time>--:--:--</h2>
+          <p class="local-date" data-local-date>Loading date...</p>
+        </div>
+        <div class="status-pill" aria-live="polite">
+          <span class="pulse" aria-hidden="true"></span>
+          Live
+        </div>
+      </section>
+
+      <section aria-labelledby="timezone-title">
+        <div class="section-heading">
+          <div>
+            <p class="label">Global dashboard</p>
+            <h2 id="timezone-title">12 Time Zones</h2>
+          </div>
+          <p class="hint">Updated every second</p>
+        </div>
+
+        <div class="timezone-grid" data-timezone-grid aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Built with HTML, CSS, and JavaScript. No runtime dependencies.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

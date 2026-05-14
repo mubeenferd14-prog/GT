@@ -1,0 +1,21 @@
+{
+  "name": "digital-clock-multi-timezone",
+  "version": "0.1.0",
+  "description": "Dependency-free multi-timezone digital clock built with HTML, CSS, and JavaScript.",
+  "private": false,
+  "scripts": {
+    "test": "node tests/smoke.test.js"
+  },
+  "keywords": [
+    "digital-clock",
+    "timezone",
+    "javascript",
+    "html",
+    "css",
+    "beginner-friendly",
+    "open-source"
+  ],
+  "author": "Mubeen Mohammad",
+  "license": "MIT",
+  "devDependencies": {}
+}
