@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Clock displaying current time across 12 major global time zones">
+    <meta name="keywords" content="clock, time zones, digital clock, world clock">
+    <meta name="author" content="mubeenferd14-prog">
+    <title>Digital Clock - Multi-Timezone Display</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Digital Clock</h1>
+            <p class="subtitle">Real-time Multi-Timezone Display</p>
+        </header>
+
+        <div class="controls">
+            <button id="themeToggle" class="btn btn-icon" title="Toggle Dark Mode">🌙</button>
+            <button id="formatToggle" class="btn" title="Toggle 12/24 Hour Format">12 Hour</button>
+            <button id="soundToggle" class="btn" title="Toggle Sound Notifications">🔔 Sound ON</button>
+            <button id="customizeBtn" class="btn" title="Customize Timezones">⚙️ Customize</button>
+            <button id="exportBtn" class="btn" title="Export Timezone Data">📥 Export</button>
+        </div>
+
+        <div class="clocks-grid" id="clocksGrid">
+            <!-- Clocks will be inserted here by JavaScript -->
+        </div>
+
+        <footer>
+            <p>Last updated: <span id="lastUpdate">--:--:--</span></p>
+            <p>Click customize to add or remove timezones</p>
+        </footer>
+    </div>
+
+    <!-- Customize Modal -->
+    <div id="customizeModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Customize Timezones</h2>
+            <div class="modal-body">
+                <div class="timezone-list" id="timezoneList">
+                    <!-- Checkboxes will be inserted here -->
+                </div>
+            </div>
+            <button id="saveCustomization" class="btn btn-primary">Save Changes</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
